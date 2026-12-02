@@ -2,8 +2,8 @@
 
 ## Talaba haqida
 
-- **F.I.Sh:** [Seytmanov Samad]
-- **Guruh:** [ SRM003-2]
+- **F.I.Sh:** Seytmanov Samad
+- **Guruh:** SRM003-2
 - **Fan:** Operatsion tizimlar
 - **O'qituvchi:** Bekimmetova Durdona
 - **Mavzu:** Sudoku Game — C tilida grafik interfeysli o'yin
