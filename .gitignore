@@ -1,0 +1,4 @@
+sudoku.exe
+*.o
+*.log
+.vscode/
